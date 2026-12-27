@@ -62,3 +62,4 @@ Create a dedicated Capture subfolder per session and name it with the client and
 Capture One, Capture One Live, and Phase One are trademarks of Phase One A/S. Screens and workflow described reflect a Windows 10/11 studio setup and may differ in other versions or configurations.
 
 <!-- m:cbcd2189f6 -->
+
